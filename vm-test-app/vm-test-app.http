@@ -1,0 +1,7 @@
+﻿@vm_test_app_HostAddress = http://localhost:5089
+
+GET {{vm_test_app_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
